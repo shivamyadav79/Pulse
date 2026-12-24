@@ -8,6 +8,17 @@ Pulse is a lightweight (~1 MB) native Swift/AppKit utility engineered for macOS 
 
 ---
 
+## Screenshots
+
+| System Vitals | Command Palette |
+|---|---|
+| ![Pulse System Vitals](docs/vitals.jpg) | ![Pulse Command Palette](docs/commands.jpg) |
+
+### Developer Junk & Caches
+![Pulse Developer Junk & Caches](docs/caches.jpg)
+
+---
+
 ## Opening Pulse
 
 - **`⌃⌥P`** (Control+Option+P) from anywhere — no permissions required.
